@@ -1,3 +1,6 @@
+# Variáveis de ambiente (nunca vão para o Git)
+.env
+
 # Python
 __pycache__/
 *.pyc
