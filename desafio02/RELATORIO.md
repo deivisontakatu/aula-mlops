@@ -1,6 +1,7 @@
 # Desafio 2: relatório
 
 **Aluno(a):**
+**Aluno(a):** Deivison Takatu
 
 ## 1. Execução do pipeline
 
@@ -25,6 +26,11 @@ Cole a resposta do `curl` do passo 4:
 
 ```json
 
+{
+  "cnt": [55, 29, 17, 13, 11, 41, 173, 486, 707, 340, 206, 228, 296, 271, 253, 278, 451, 871, 851, 607, 447, 328, 251, 163],
+  "total": 7373,
+  "model_version": "1"
+}
 ```
 
 ## 4. Complete a tabela
@@ -35,3 +41,7 @@ Cole a resposta do `curl` do passo 4:
 | Hora com mais aluguéis previstos | |
 | `model_version` | |
 | | |
+|---|---:|
+| Total previsto para 15/08/2012 | 7.373 aluguéis |
+| Hora com mais aluguéis previstos | 17h, com 871 aluguéis |
+| `model_version` | `1` |
